@@ -1,0 +1,6 @@
+{
+  "name": "โปรแกรมบันทึกข้อมูลเวรแก้",
+  "description": "โปรแกรมบันทึกข้อมูลเวรแก้ กฟส.ฝาง การไฟฟ้าส่วนภูมิภาคสาขาฝาง",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
