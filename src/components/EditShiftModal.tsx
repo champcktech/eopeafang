@@ -726,7 +726,11 @@ export const EditShiftModal: React.FC<EditShiftModalProps> = ({
             {/* 3 Big Shift Buttons */}
             <div className="grid grid-cols-3 gap-2 pt-1">
               {SHIFT_OPTIONS.map((opt) => {
-                const isActive = formData.timeRange.includes(opt.shortTime.split(' - ')[0]);
+                const normalizeTimeRange = (s: string) =>
+                  s.replace(/:/g, '.').replace(/\s+/g, '').replace(/น\.?/g, '');
+                const isActive = normalizeTimeRange(formData.timeRange).includes(
+                  normalizeTimeRange(opt.shortTime)
+                );
                 return (
                   <button
                     key={opt.id}
