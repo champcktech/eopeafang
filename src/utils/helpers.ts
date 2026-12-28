@@ -125,7 +125,7 @@ ${shift.eoOfficer.name} ${shift.eoOfficer.position} ${shift.eoOfficer.phone}
 ☎️ เบอร์โทรศัพท์ติดต่อ ${shift.mainPhone}
 📞 PEA Contact Center ${shift.peaCallCenter}
 
-🌐 ระบบตารางเวรออนไลน์: https://champcktech.github.io/EO/`;
+🌐 ระบบตารางเวรออนไลน์: https://eopeafang.champ5698.workers.dev/`;
 }
 
 export function generateVCard(officer: DutyOfficer, stationName: string = 'กฟส.ฝาง'): string {
